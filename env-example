@@ -1,0 +1,13 @@
+# ---- Servidor de Appium ----
+APPIUM_HOST=http://127.0.0.1
+APPIUM_PORT=4723
+
+
+# ---- Dispositivo ----
+DEVICE_NAME=samsung SM-A057G
+PLATFORM_VERSION=15
+APP_PATH=./app/app.apk
+
+# ---- Datos de prueba ----
+ADMIN_EMAIL=admin@medik.com
+ADMIN_PASSWORD=12345
